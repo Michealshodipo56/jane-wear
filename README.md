@@ -1,12 +1,12 @@
 # Jane Wears — The Living Atelier
 
-Next.js App Router, TypeScript, Tailwind CSS and GSAP. Static export for Sites hosting.
+Next.js App Router, TypeScript, Tailwind CSS and GSAP. Requires Next.js server hosting for booking email delivery.
 
-Run `npm install`, then `npm run dev`. Production: `npm run build`. TypeScript: `npm run typecheck`. Build output is `out/`.
+Run `npm install`, then `npm run dev`. Production: `npm run build`. TypeScript: `npm run typecheck`. Start production with `npx next start`.
 
 The hero is an AI editorial concept. Lookbook images are licensed stock inspiration; credits live in `assets/images/SOURCES.md`. Replace them with authentic work before presenting a commissioned portfolio. Garment entries are maintained in `app/data.ts`.
 
-Request, contact, and appointment forms download unsent JSON drafts. No personal information or reference photos is transmitted or persisted. Image previews last for the browser session; draft exports list filenames only. Production delivery needs a configured backend or verified delivery destination, upload storage if required, and appropriate privacy copy. Dates and times are preferences, not confirmed availability.
+Outfit requests submit to `/api/request` and email the atelier using Resend. Set `RESEND_API_KEY`, `BOOKING_FROM_EMAIL` (verified sender), and optionally `BOOKING_TO_EMAIL` (defaults to Janetibukuk@gmail.com) in server environment variables. Reference images are limited to four and 3 MB total. Contact and appointment forms still export drafts. Dates are preferences, not confirmed availability.
 
 Designer biography, portrait, phone, email, address, and social links are pending business input.
 
