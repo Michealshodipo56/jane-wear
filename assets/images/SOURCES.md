@@ -19,3 +19,35 @@ Pexels license: https://www.pexels.com/license/ (checked 2026-11-20).
 Hero: AI-generated editorial concept model, not the designer or a photographed Jane Wears garment. Built-in image generation requested a full-length adult Nigerian model wearing a sculptural Ankara gown, natural skin and fabric texture, soft studio lighting, and a transparent background for layered hero typography.
 
 Atelier intro (`atelier-workspace.jpg`): Pexels stock of a fashion designer’s workspace. Style inspiration, not a photograph of the Jane Wears studio.
+
+
+## Women-first Nigerian style inspiration expansion — December 2026
+
+The following outside photographs are **inspiration references, not garments made by Jane Wears**. The gallery now defaults to women's styles because the designer focuses primarily on women's outfits. All images link back to the independent source asset; use them for silhouette and fabric ideas, not claims about the designer's past work.
+
+| Inspiration image | Pexels reference |
+| --- | --- |
+| The modern muse — replacement | [Pexels 38003300](https://www.pexels.com/photo/38003300/) |
+| Shared heritage — replacement | [Pexels 36014499](https://www.pexels.com/photo/36014499/) |
+| Garden Ankara silhouette | [Pexels 37994011](https://www.pexels.com/photo/37994011/) |
+| Ankara in the park | [Pexels 38003154](https://www.pexels.com/photo/38003154/) |
+| Colourful Ankara daywear | [Pexels 20370167](https://www.pexels.com/photo/20370167/) |
+| Printed day dress | [Pexels 40662494](https://www.pexels.com/photo/40662494/) |
+| The printed boubou | [Pexels 18250131](https://www.pexels.com/photo/18250131/) |
+| Blue boubou statement | [Pexels 16169342](https://www.pexels.com/photo/16169342/) |
+| Green gele occasion look | [Pexels 34752369](https://www.pexels.com/photo/34752369/) |
+| Ceremonial headscarf gown | [Pexels 37883008](https://www.pexels.com/photo/37883008/) |
+| Studio native ensemble | [Pexels 40469237](https://www.pexels.com/photo/40469237/) |
+| Traditional dressing for two | [Pexels 34576726](https://www.pexels.com/photo/34576726/) |
+| Embellished lace dress | [Pexels 20423010](https://www.pexels.com/photo/20423010/) |
+| Bridal lace silhouette | [Pexels 39984596](https://www.pexels.com/photo/39984596/) |
+| Red Aso Ebi dressing | [Pexels 12118377](https://www.pexels.com/photo/12118377/) |
+| Aso Oke and gele | [Pexels 40113539](https://www.pexels.com/photo/40113539/) |
+| Square-neck two-piece | [Pexels 17738166](https://www.pexels.com/photo/17738166/) |
+| Red skirt composition | [Pexels 33955506](https://www.pexels.com/photo/33955506/) |
+| Twilight evening gown | [Pexels 33955519](https://www.pexels.com/photo/33955519/) |
+| Formal evening sparkle | [Pexels 33890249](https://www.pexels.com/photo/33890249/) |
+| Floral celebration gowns | [Pexels 40469242](https://www.pexels.com/photo/40469242/) |
+| The celebration edit | [Pexels 34428611](https://www.pexels.com/photo/34428611/) |
+
+The original portrait photos used for 'The modern muse' and 'Shared heritage' were replaced in the data catalogue. External images remain subject to the [Pexels License](https://www.pexels.com/license/); avoid implying the photographer or pictured models endorse Jane Wears.
