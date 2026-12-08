@@ -86,7 +86,7 @@ export function Gallery({preview=false}:{preview?:boolean}){
       <p role="status">{matching.length} {matching.length===1?'look':'looks'} found</p>
     </div>}
     {!preview&&<div className="audience-filters" role="group" aria-label="Browse outfit inspiration">{[['Women',"Women's styles"],['Men',"Men's styles"],['All','All styles']].map(([value,label])=><button key={value} type="button" aria-pressed={audience===value} onClick={()=>{setAudience(value);setFilter('All')}}>{label}</button>)}</div>}
-    <div className="filters" aria-label="Filter inspiration">{['All',...categories].map(category=><button key={category} aria-pressed={filter===category} onClick={()=>setFilter(category)}>{category}</button>)}</div>
+    <div className="filters" aria-label="Filter inspiration">{['All',...categories.filter(category=>audience==='All'||looks.some(look=>look.category===category&&look.audience===audience))].map(category=><button key={category} aria-pressed={filter===category} onClick={()=>setFilter(category)}>{category}</button>)}</div>
     {shown.length>0?<div className="lookbook">{shown.map((look,index)=><Link className={'look look-'+index} key={look.slug} href={'/our-work/'+look.slug}><div><img src={look.image.startsWith('https://')?look.image:'/images/'+look.image} alt={look.description} loading="lazy"/><span className="look-open">Explore the look ↗</span></div><p><span>{look.title}</span><small>{look.category}</small></p></Link>)}</div>:<div className="gallery-empty"><h2>No looks found.</h2><p>Try another search or browse all styles.</p><button type="button" className="text-link" onClick={()=>{setQuery('');setFilter('All')}}>Show all looks ↗</button></div>}
   </>;
 }
