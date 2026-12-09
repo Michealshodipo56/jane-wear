@@ -100,3 +100,11 @@
 .contact-guide h2{margin:10px 0 25px}
 .contact-guide p{max-width:680px;margin:0 auto 25px;line-height:1.85}
 @media(max-width:700px){.audience-filters{gap:8px}.audience-filters button{font-size:.72rem;padding:10px 13px}}
+
+/* Direct email options: browser compose, native mail handler, and copy fallback. */
+.email-actions{display:flex;align-items:center;justify-content:center;gap:12px 20px;flex-wrap:wrap;min-width:0}
+.email-actions .button{margin:0}
+.email-actions .text-link{display:inline-flex;align-items:center;min-height:44px;background:transparent;border:0;color:inherit;font:inherit;font-size:.85rem;cursor:pointer;padding:8px 5px;text-decoration:underline;text-underline-offset:4px}
+.email-actions .text-link:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.email-feedback{flex-basis:100%;text-align:center;font-size:.85rem;line-height:1.6;margin:2px 0}
+@media(max-width:700px){.email-actions{width:100%;flex-direction:column;gap:8px}.email-actions .button{width:100%;justify-content:center}}
