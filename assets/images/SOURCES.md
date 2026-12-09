@@ -56,3 +56,10 @@ The original portrait photos used for 'The modern muse' and 'Shared heritage' we
 
 - Replaced the previous Shared Heritage gallery image with [Nigerian traditional lace gown photographed by Taiye Salawu](https://www.pexels.com/photo/elegant-nigerian-bride-in-traditional-lace-gown-39984605/). This full-length fashion reference emphasizes the garment's design and lace details. It is **independent stock inspiration**, not a Jane Wears commission.
 - Removed the unrelated **Satin evening dress** and **Tailored blazer** entries from `app/data.ts`; those images are no longer part of the gallery.
+
+## December 9 — Replace the entire Shared Heritage entry
+
+- Removed the “Shared heritage” title, traditional bridal-lace image, and garment description from the active lookbook.
+- Added **Print-play jumpsuit**, a contemporary blue-and-green patterned womenswear jumpsuit, under **Bespoke Creations**.
+- Photographer: **Jennifer Enujiugha**. [Pexels source photo](https://www.pexels.com/photo/standing-woman-in-blue-and-green-jumpsuit-3205254/).
+- This is a **style reference only**, not clothing designed or sewn by Jane Wears. The garment is described as patterned; the exact fabric origin is not verified.
