@@ -51,3 +51,8 @@ The following outside photographs are **inspiration references, not garments mad
 | The celebration edit | [Pexels 34428611](https://www.pexels.com/photo/34428611/) |
 
 The original portrait photos used for 'The modern muse' and 'Shared heritage' were replaced in the data catalogue. External images remain subject to the [Pexels License](https://www.pexels.com/license/); avoid implying the photographer or pictured models endorse Jane Wears.
+
+## December 9 — Shared Heritage image revision
+
+- Replaced the previous Shared Heritage gallery image with [Nigerian traditional lace gown photographed by Taiye Salawu](https://www.pexels.com/photo/elegant-nigerian-bride-in-traditional-lace-gown-39984605/). This full-length fashion reference emphasizes the garment's design and lace details. It is **independent stock inspiration**, not a Jane Wears commission.
+- Removed the unrelated **Satin evening dress** and **Tailored blazer** entries from `app/data.ts`; those images are no longer part of the gallery.
