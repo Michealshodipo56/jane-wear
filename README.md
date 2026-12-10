@@ -1,6 +1,23 @@
-# Jane Wears — The Living Atelier
+<div align="center">
+  <a href="https://jane-wear.vercel.app/"><img src="public/social-preview.jpg" alt="Jane Wears project preview" width="900"></a>
 
-A Nigerian fashion design and tailoring website built with Next.js App Router, TypeScript, and GSAP.
+# Jane Wears
+
+**Tailored to belong.**
+
+[![Open live site](https://img.shields.io/badge/Open%20live%20site-A17B5B?style=for-the-badge&logo=vercel&logoColor=121212)](https://jane-wear.vercel.app/)
+
+</div>
+
+Bespoke Nigerian fashion and tailoring website with a category-based lookbook and outfit inquiries by WhatsApp or email.
+
+## At a glance
+
+| Explore | What it does |
+| --- | --- |
+| **Lookbook** | Browse Ankara, native wear and occasion styles. |
+| **Outfit details** | Find inspiration and share the selected look with the designer. |
+| **Direct inquiries** | Ask about fabrics and tailoring through WhatsApp or email. |
 
 ## Local development
 
