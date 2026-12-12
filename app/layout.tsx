@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import './styles.css';
+import './atelier.css';
 import { Header, Footer } from './ui';
 const socialTitle = "Jane Wears | Bespoke Nigerian Fashion";
 const socialDescription = "Explore bespoke Nigerian fashion, from Ankara and native wear to outfits made for special occasions.";

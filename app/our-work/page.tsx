@@ -1,3 +1,27 @@
-import { Gallery, Closing } from '../ui';
-export const metadata={title:'Our Work'};
-export default function Work(){return <main id="main"><section className="page-heading lookbook-heading"><div><span className="eyebrow">THE LOOKBOOK</span><h1>Wear your<br/><em>own story.</em></h1></div><div className="lookbook-heading-copy"><p>Browse Nigerian clothing styles for ideas. Find a silhouette you love, then discuss the fabric you have or the design you want with Jane Wears.</p><p className="notice">Style inspiration from independent photographers. These images are not Jane Wears commissions; our original portfolio will follow.</p></div></section><section className="section gallery-section"><Gallery/></section><Closing/></main>}
+import { Gallery } from '../Gallery';
+import { AtelierClosing } from '../AtelierSections';
+
+export const metadata = { title: 'Our Work' };
+
+export default function Work() {
+  return (
+    <main id="main">
+      <div className="atelier-subpage">
+        <div className="atelier-frame">
+          <header className="service-lead lookbook-lead">
+            <div>
+              <span className="atelier-kicker">The lookbook</span>
+              <h1>Find a look <em>to make your own.</em></h1>
+            </div>
+            <div>
+              <p className="subpage-lead">Explore Nigerian outfit references, then discuss a silhouette or detail you love with Jane.</p>
+              <p className="lookbook-credit">Style inspiration by independent photographers.</p>
+            </div>
+          </header>
+          <Gallery />
+        </div>
+      </div>
+      <AtelierClosing />
+    </main>
+  );
+}
