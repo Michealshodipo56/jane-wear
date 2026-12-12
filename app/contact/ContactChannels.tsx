@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { EmailActions } from '../EmailActions';
-import { outfitWhatsApp, readSelection, selectionQuery, type AtelierSelection } from '../atelier';
+import { outfitWhatsApp, readSelection, type AtelierSelection } from '../atelier';
 
 export function ContactChannels({ selection }: { selection?: AtelierSelection }) {
   const description = selection && `${selection.silhouette.name} · ${selection.fabric.name}`;
@@ -16,7 +16,7 @@ export function ContactChannels({ selection }: { selection?: AtelierSelection })
       {selection && (
         <div className="contact-selection">
           <div><span>Your cutting table selection</span><strong>{description}</strong></div>
-          <Link className="atelier-link" href={`/?${selectionQuery(selection)}#cutting-table`}>Edit your idea</Link>
+          <Link className="atelier-link" href="/#cutting-table">View the cutting table</Link>
         </div>
       )}
       <div className="contact-channels">

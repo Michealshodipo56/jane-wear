@@ -1,7 +1,7 @@
 export const silhouettes = [
-  { id: 'a-line', name: 'A-line dress', note: 'A shaped waist and a skirt that opens towards the hem.' },
-  { id: 'two-piece', name: 'Skirt & blouse', note: 'Separate pieces that let you vary the fit above and below the waist.' },
-  { id: 'boubou', name: 'Boubou', note: 'A loose, flowing cut with room across the shoulders and sleeves.' },
+  { id: 'a-line', name: 'A-line dress' },
+  { id: 'two-piece', name: 'Skirt & blouse' },
+  { id: 'boubou', name: 'Boubou' },
 ] as const;
 
 export const fabrics = [
@@ -19,10 +19,6 @@ export function readSelection(params: { get: (key: string) => string | null }): 
   const silhouette = silhouettes.find(item => item.id === params.get('silhouette'));
   const fabric = fabrics.find(item => item.id === params.get('fabric'));
   return silhouette && fabric ? { silhouette, fabric } : undefined;
-}
-
-export function selectionQuery({ silhouette, fabric }: AtelierSelection) {
-  return new URLSearchParams({ silhouette: silhouette.id, fabric: fabric.id }).toString();
 }
 
 export function outfitWhatsApp(message: string) {

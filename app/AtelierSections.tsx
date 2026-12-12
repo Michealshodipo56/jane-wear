@@ -10,7 +10,7 @@ export function InspirationEdit() {
   return (
     <section className="inspiration-edit" aria-labelledby="inspiration-title">
       <div className="atelier-frame">
-        <div className="edit-heading">
+        <div className="edit-heading" data-atelier-enter>
           <div>
             <span className="atelier-kicker">The lookbook</span>
             <h2 id="inspiration-title">An eye for <em>the details.</em></h2>
@@ -19,9 +19,9 @@ export function InspirationEdit() {
         </div>
         <div className="edit-spread">
           {references.map(reference => (
-            <figure key={reference.category}>
+            <figure key={reference.category} data-atelier-enter>
               <Link href={`/our-work?category=${encodeURIComponent(reference.category)}`} prefetch={false}>
-                <div className="edit-image">
+                <div className="edit-image" data-atelier-photo>
                   <img src={`/images/cutting-room/${reference.image}.webp`} alt={reference.alt} loading="lazy" decoding="async" />
                 </div>
                 <figcaption>
@@ -49,7 +49,7 @@ export function FittingProcess() {
   return (
     <section className="fit-process" aria-labelledby="process-title">
       <div className="atelier-frame process-layout">
-        <div className="process-heading">
+        <div className="process-heading" data-atelier-enter>
           <span className="atelier-kicker">From idea to fitting</span>
           <h2 id="process-title">How we make <em>it yours.</em></h2>
           <p>Three things to discuss before scissors meet cloth.</p>
@@ -57,7 +57,7 @@ export function FittingProcess() {
         </div>
         <ol className="seam-steps">
           {steps.map(step => (
-            <li className="seam-step" key={step.title}>
+            <li className="seam-step" key={step.title} data-atelier-enter>
               <span className="seam-node" aria-hidden="true" />
               <div>
                 <h3>{step.title}</h3>
@@ -75,7 +75,7 @@ export function FittingProcess() {
 export function AtelierClosing() {
   return (
     <section className="atelier-closing">
-      <div className="atelier-frame">
+      <div className="atelier-frame" data-atelier-enter>
         <h2>What are you <em>dressing for?</em></h2>
         <div>
           <p>Bring a reference, a piece of fabric or an occasion you’re looking forward to.</p>
