@@ -42,7 +42,7 @@ export function CuttingTable() {
         <div className="cutting-intro">
           <span className="atelier-kicker">The cutting table</span>
           <h2 id="cutting-title">See how the cloth <em>takes shape.</em></h2>
-          <p>Pick a silhouette and lay the cloth over its pattern. Take the combination you like to Jane.</p>
+          <p>Choose a cut, lay cloth over the pattern and bring your combination to Jane.</p>
         </div>
 
         <div className="cutting-grid">
@@ -50,7 +50,7 @@ export function CuttingTable() {
             <div className="cutting-board" data-fabric={fabric.id} data-sliding={sliding}
               style={{ '--cloth-spread': `${spread}%` } as CSSProperties}>
               <div className="board-edge" aria-hidden="true" />
-              <div className="board-top">
+              <div className="board-top" aria-hidden="true">
                 <span>Jane Wears <b aria-hidden="true">/</b> Pattern room</span>
                 <span>{spreadDescription}</span>
               </div>

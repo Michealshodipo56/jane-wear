@@ -15,7 +15,7 @@ export function InspirationEdit() {
             <span className="atelier-kicker">The lookbook</span>
             <h2 id="inspiration-title">An eye for <em>the details.</em></h2>
           </div>
-          <p>Look for the sleeves, print or the way a skirt falls. Each photograph is credited style inspiration.</p>
+          <p>Find a sleeve, print or skirt shape to discuss with Jane. Each photograph is credited style inspiration.</p>
         </div>
         <div className="edit-spread">
           {references.map(reference => (
