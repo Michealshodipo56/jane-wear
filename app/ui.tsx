@@ -4,14 +4,13 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-export function Header(){const [open,setOpen]=useState(false);const path=usePathname();useEffect(()=>setOpen(false),[path]);return <header className="header"><Link className="logo" href="/"><img src="/jane-wears-mark.svg?v=2" alt="" className="logo-mark" width={46} height={46}/>JANE WEARS<span>THE LIVING ATELIER</span></Link><button className="menu-toggle" aria-expanded={open} aria-controls="navigation" onClick={()=>setOpen(!open)}>{open?'Close':'Menu'}</button><nav id="navigation" className={open?'open':''} aria-label="Main navigation">{[['/','Home'],['/our-work','Our Work'],['/services','Services'],['/contact','Contact']].map(([href,label])=><Link key={href} href={href} aria-current={path===href?'page':undefined}>{label}</Link>)}</nav><Link className="nav-cta" href="/contact">Discuss an Outfit <span>↗</span></Link></header>}
+export function Header(){const [open,setOpen]=useState(false);const path=usePathname();useEffect(()=>setOpen(false),[path]);return <header className="header"><Link className="logo" href="/"><img src="/jane-wears-logo.svg" alt="Jane Wears — The Living Atelier" className="logo-lockup" width={1541} height={280}/></Link><button className="menu-toggle" aria-expanded={open} aria-controls="navigation" onClick={()=>setOpen(!open)}>{open?'Close':'Menu'}</button><nav id="navigation" className={open?'open':''} aria-label="Main navigation">{[['/','Home'],['/our-work','Our Work'],['/services','Services'],['/contact','Contact']].map(([href,label])=><Link key={href} href={href} aria-current={path===href?'page':undefined}>{label}</Link>)}</nav><Link className="nav-cta" href="/contact">Discuss an Outfit <span>↗</span></Link></header>}
 export function Footer() {
   return (
     <footer className="atelier-footer">
       <div className="footer-top">
         <Link className="logo" href="/">
-          <img src="/jane-wears-mark.svg?v=2" alt="" className="logo-mark" width={46} height={46} />
-          JANE WEARS
+          <img src="/jane-wears-logo.svg" alt="Jane Wears — The Living Atelier" className="logo-lockup" width={1541} height={280}/>
           <span>DESIGNED TO EXPRESS. TAILORED TO BELONG.</span>
         </Link>
         <p>A Nigerian fashion studio.<br />Bespoke design and tailoring.</p>
