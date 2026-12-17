@@ -65,4 +65,34 @@ export function MotionRoot({ children }: { children: React.ReactNode }) {
 
   return <div ref={ref}>{children}</div>;
 }
-export function Hero(){const ref=useRef<HTMLElement>(null);return <section className="hero" ref={ref} onPointerMove={e=>{if(!matchMedia('(min-width: 1000px) and (prefers-reduced-motion: no-preference)').matches)return;ref.current?.style.setProperty('--drift',`${(e.clientX/innerWidth-.5)*8}px`)}} onPointerLeave={()=>ref.current?.style.setProperty('--drift','0px')}><div className="studio-light" aria-hidden="true"/><div className="hero-topline"><span>FASHION DESIGN & BESPOKE TAILORING</span><span>ROOTED IN CULTURE. MADE FOR YOU.</span></div><h1 className="hero-wordmark">JANE WEARS</h1><picture><source media="(max-width: 599px)" type="image/webp" srcSet="/images/hero-model-phone.webp"/><img className="hero-model" src="/images/hero-model-v2.png" alt="Editorial concept: a Nigerian model in a patterned Ankara gown" fetchPriority="high"/></picture><div className="hero-copy"><span className="eyebrow">THE LIVING ATELIER</span><h2>Designed to express.<br/><em>Tailored to belong.</em></h2><Link className="button dark" href="/our-work">Explore Our Work <span>↗</span></Link><Link className="text-link" href="/contact">Discuss Your Look</Link></div><div className="hero-note"><span>AN EXPRESSION<br/>OF YOUR OWN.</span><p>Thoughtfully designed.<br/>Beautifully made.<br/>Unmistakably you.</p></div><div className="hero-bottom"><span>SCROLL TO DISCOVER</span><span className="thin-line"/><span>EDITORIAL CONCEPT</span></div></section>}
+export function Hero() {
+  return (
+    <section className="hero">
+      <div className="studio-light" aria-hidden="true" />
+      <div className="hero-topline">
+        <span>FASHION DESIGN & BESPOKE TAILORING</span>
+        <span>ROOTED IN CULTURE. MADE FOR YOU.</span>
+      </div>
+      <h1 className="hero-wordmark">JANE WEARS</h1>
+      <picture>
+        <source media="(max-width: 599px)" type="image/webp" srcSet="/images/hero-model-phone.webp" />
+        <img className="hero-model" src="/images/hero-model-v2.png" alt="Editorial concept: a Nigerian model in a patterned Ankara gown" fetchPriority="high" />
+      </picture>
+      <div className="hero-copy">
+        <span className="eyebrow">THE LIVING ATELIER</span>
+        <h2>Designed to express.<br /><em>Tailored to belong.</em></h2>
+        <Link className="button dark" href="/our-work">Explore Our Work <span>↗</span></Link>
+        <Link className="text-link" href="/contact">Discuss Your Look</Link>
+      </div>
+      <div className="hero-note">
+        <span>AN EXPRESSION<br />OF YOUR OWN.</span>
+        <p>Thoughtfully designed.<br />Beautifully made.<br />Unmistakably you.</p>
+      </div>
+      <div className="hero-bottom">
+        <span>SCROLL TO DISCOVER</span>
+        <span className="thin-line" />
+        <span>EDITORIAL CONCEPT</span>
+      </div>
+    </section>
+  );
+}
