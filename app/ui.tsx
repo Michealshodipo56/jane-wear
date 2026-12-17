@@ -16,41 +16,20 @@ export function MotionRoot({ children }: { children: React.ReactNode }) {
     gsap.registerPlugin(ScrollTrigger);
     const motion = gsap.matchMedia(root);
     motion.add('(prefers-reduced-motion: no-preference)', () => {
-      gsap.from('.hero-wordmark', { y: 50, opacity: 0, duration: 1.3, ease: 'power3.out' });
-      gsap.from('.hero-model', { opacity: 0, y: 24, duration: 1.2, delay: .15 });
-      root.querySelectorAll<HTMLElement>('[data-reveal]').forEach(element => {
-        gsap.from(element, {
-          y: 30, opacity: 0, duration: .85,
-          scrollTrigger: { trigger: element, start: 'top 92%', once: true },
-        });
+      gsap.from('.hero-model, .studio-light', { opacity: .68, duration: .8 });
+      gsap.from('.edit-spread figure', {
+        y: 12, stagger: .09, duration: .45,
+        scrollTrigger: { trigger: '.edit-spread', start: 'top 94%', once: true },
       });
 
-      root.querySelectorAll<HTMLElement>('[data-atelier-enter]').forEach(element => {
-        gsap.from(element, {
-          y: 38, opacity: .24, duration: .9, ease: 'power3.out',
-          scrollTrigger: { trigger: element, start: 'top 89%', once: true },
-        });
-      });
-
-      root.querySelectorAll<HTMLElement>('[data-atelier-photo]').forEach(element => {
-        gsap.fromTo(element,
-          { clipPath: 'inset(0 0 24% 0)' },
-          {
-            clipPath: 'inset(0 0 0% 0)', duration: 1.1, ease: 'power3.out',
-            scrollTrigger: { trigger: element, start: 'top 88%', once: true },
-          },
-        );
-      });
-
-      const board = root.querySelector<HTMLElement>('.cutting-board');
+      const board = root.querySelector('.cutting-board');
       if (board) {
-        gsap.fromTo(board,
-          { '--cloth-spread': '20%' },
-          {
-            '--cloth-spread': '100%', ease: 'none',
-            scrollTrigger: { trigger: board, start: 'top 86%', end: 'center 40%', scrub: true },
-          },
-        );
+        const sequence = gsap.timeline({
+          scrollTrigger: { trigger: board, start: 'top 88%', end: 'center 34%', scrub: true },
+        });
+        sequence.from('.paper-sheet', { y: 12, opacity: .8 })
+          .from('.pattern-center, .grainline', { scaleY: 0, transformOrigin: 'top' })
+          .fromTo(board, { '--cloth-spread': '0%' }, { '--cloth-spread': '100%', duration: 1 });
       }
     });
 
@@ -59,4 +38,4 @@ export function MotionRoot({ children }: { children: React.ReactNode }) {
 
   return <div ref={ref}>{children}</div>;
 }
-export function Hero(){const ref=useRef<HTMLElement>(null);return <section className="hero" ref={ref} onPointerMove={e=>{if(!matchMedia('(min-width: 1000px) and (prefers-reduced-motion: no-preference)').matches)return;ref.current?.style.setProperty('--drift',`${(e.clientX/innerWidth-.5)*8}px`)}} onPointerLeave={()=>ref.current?.style.setProperty('--drift','0px')}><div className="hero-topline"><span>FASHION DESIGN & BESPOKE TAILORING</span><span>ROOTED IN CULTURE. MADE FOR YOU.</span></div><h1 className="hero-wordmark">JANE WEARS</h1><picture><source media="(max-width: 599px)" type="image/webp" srcSet="/images/hero-model-phone.webp"/><img className="hero-model" src="/images/hero-model-v2.png" alt="Editorial concept: a Nigerian model in a patterned Ankara gown" fetchPriority="high"/></picture><div className="hero-copy"><span className="eyebrow">THE LIVING ATELIER</span><h2>Designed to express.<br/><em>Tailored to belong.</em></h2><Link className="button dark" href="/our-work">Explore Our Work <span>↗</span></Link><Link className="text-link" href="/contact">Discuss Your Look</Link></div><div className="hero-note"><span>AN EXPRESSION<br/>OF YOUR OWN.</span><p>Thoughtfully designed.<br/>Beautifully made.<br/>Unmistakably you.</p></div><div className="hero-bottom"><span>SCROLL TO DISCOVER</span><span className="thin-line"/><span>EDITORIAL CONCEPT</span></div></section>}
+export function Hero(){const ref=useRef<HTMLElement>(null);return <section className="hero" ref={ref} onPointerMove={e=>{if(!matchMedia('(min-width: 1000px) and (prefers-reduced-motion: no-preference)').matches)return;ref.current?.style.setProperty('--drift',`${(e.clientX/innerWidth-.5)*8}px`)}} onPointerLeave={()=>ref.current?.style.setProperty('--drift','0px')}><div className="studio-light" aria-hidden="true"/><div className="hero-topline"><span>FASHION DESIGN & BESPOKE TAILORING</span><span>ROOTED IN CULTURE. MADE FOR YOU.</span></div><h1 className="hero-wordmark">JANE WEARS</h1><picture><source media="(max-width: 599px)" type="image/webp" srcSet="/images/hero-model-studio.webp"/><img className="hero-model" src="/images/hero-model-v2.png" alt="Editorial concept: a Nigerian model in a patterned Ankara gown" fetchPriority="high"/></picture><div className="hero-copy"><span className="eyebrow">THE LIVING ATELIER</span><h2>Designed to express.<br/><em>Tailored to belong.</em></h2><Link className="button dark" href="/our-work">Explore Our Work <span>↗</span></Link><Link className="text-link" href="/contact">Discuss Your Look</Link></div><div className="hero-note"><span>AN EXPRESSION<br/>OF YOUR OWN.</span><p>Thoughtfully designed.<br/>Beautifully made.<br/>Unmistakably you.</p></div><div className="hero-bottom"><span>SCROLL TO DISCOVER</span><span className="thin-line"/><span>EDITORIAL CONCEPT</span></div></section>}
