@@ -11,11 +11,11 @@ export default function Home() {
         <Hero />
         <TailorTape />
         <section className="intro section">
-          <div className="intro-photo">
+          <div className="intro-photo" data-atelier-enter>
             <img src="/images/atelier-workspace.jpg" alt="Fashion atelier workspace with a dress form, sewing machine, sketches, and fabric swatches, photographed by Michael Burrows" />
             <span className="photo-caption">THE LIVING ATELIER · STYLE INSPIRATION</span>
           </div>
-          <div className="intro-copy">
+          <div className="intro-copy" data-atelier-enter="1">
             <span className="eyebrow">
               <svg className="atelier-needle" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
                 <path

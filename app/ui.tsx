@@ -44,19 +44,26 @@ export function MotionRoot({ children }: { children: React.ReactNode }) {
     const motion = gsap.matchMedia(root);
     motion.add('(prefers-reduced-motion: no-preference)', () => {
       gsap.from('.hero-model, .studio-light', { opacity: .68, duration: .8 });
-      gsap.from('.edit-spread figure', {
-        y: 12, stagger: .09, duration: .45,
-        scrollTrigger: { trigger: '.edit-spread', start: 'top 94%', once: true },
+      root.querySelectorAll<HTMLElement>('[data-atelier-enter]').forEach(element => {
+        gsap.from(element, {
+          y: 22,
+          opacity: .6,
+          duration: .85,
+          delay: (Number(element.dataset.atelierEnter) || 0) * .075,
+          ease: 'power3.out',
+          clearProps: 'opacity,transform',
+          scrollTrigger: { trigger: element, start: 'top 93%', once: true },
+        });
       });
 
       const board = root.querySelector('.cutting-board');
       if (board) {
         const sequence = gsap.timeline({
-          scrollTrigger: { trigger: board, start: 'top 88%', end: 'center 34%', scrub: true },
+          scrollTrigger: { trigger: board, start: 'top 92%', end: 'center 42%', scrub: .35 },
         });
         sequence.from('.paper-sheet', { y: 12, opacity: .8 })
           .from('.pattern-center, .grainline', { scaleY: 0, transformOrigin: 'top' })
-          .fromTo(board, { '--cloth-spread': '0%' }, { '--cloth-spread': '100%', duration: 1 });
+          .fromTo(board, { '--cloth-spread': '0%' }, { '--cloth-spread': '100%', duration: 1, ease: 'none' });
       }
     });
 

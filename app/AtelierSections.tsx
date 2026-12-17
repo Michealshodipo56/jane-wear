@@ -18,10 +18,10 @@ export function InspirationEdit() {
           <p>Find a sleeve, print or skirt shape to discuss with Jane. Each photograph is credited style inspiration.</p>
         </div>
         <div className="edit-spread">
-          {references.map(reference => (
-            <figure key={reference.category} data-atelier-enter>
+          {references.map((reference, index) => (
+            <figure key={reference.category} data-atelier-enter={index}>
               <Link href={`/our-work?category=${encodeURIComponent(reference.category)}`} prefetch={false}>
-                <div className="edit-image" data-atelier-photo>
+                <div className="edit-image">
                   <img src={`/images/cutting-room/${reference.image}.webp`} alt={reference.alt} loading="lazy" decoding="async" />
                 </div>
                 <figcaption>
@@ -33,7 +33,7 @@ export function InspirationEdit() {
             </figure>
           ))}
         </div>
-        <div className="edit-action"><Link className="atelier-button" href="/our-work">Browse the full lookbook</Link></div>
+        <div className="edit-action" data-atelier-enter><Link className="atelier-button" href="/our-work">Browse the full lookbook</Link></div>
       </div>
     </section>
   );
@@ -75,9 +75,9 @@ export function FittingProcess() {
 export function AtelierClosing() {
   return (
     <section className="atelier-closing">
-      <div className="atelier-frame" data-atelier-enter>
-        <h2>What are you <em>dressing for?</em></h2>
-        <div>
+      <div className="atelier-frame">
+        <h2 data-atelier-enter>What are you <em>dressing for?</em></h2>
+        <div data-atelier-enter="1">
           <p>Bring a reference, a piece of fabric or an occasion you’re looking forward to.</p>
           <Link className="atelier-button atelier-button-light" href="/contact">Talk to Jane</Link>
         </div>
