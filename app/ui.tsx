@@ -81,7 +81,11 @@ export function Hero() {
       </div>
       <h1 className="hero-wordmark">JANE WEARS</h1>
       <picture>
-        <source media="(max-width: 599px)" type="image/webp" srcSet="/images/hero-model-phone.webp" />
+        <source
+          media="(max-width: 599px)"
+          type="image/webp"
+          srcSet="/images/hero-model-phone-editorial-small.webp 1x, /images/hero-model-phone-editorial.webp 2x"
+        />
         <img className="hero-model" src="/images/hero-model-v2.png" alt="Editorial concept: a Nigerian model in a patterned Ankara gown" fetchPriority="high" />
       </picture>
       <div className="hero-copy">
