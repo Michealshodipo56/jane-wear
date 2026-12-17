@@ -179,7 +179,10 @@
 
 /* Studio light and the three workroom textiles. */
 .hero,.intro,.inspiration-edit {
-  background: linear-gradient(110deg,#f6ebdbeb,#fff3e0dc), url('/images/textiles/linen.webp') center/cover;
+  background:linear-gradient(110deg,#f6ebdb4d,#fff3e02e),url('/images/textiles/linen.webp') center/cover #f6ebdb;
+}
+.hero{
+  background-image:linear-gradient(110deg,#f6ebdbb3,#fff3e099),url('/images/textiles/linen.webp');
 }
 .studio-light {
   position:absolute; inset:0; pointer-events:none;
@@ -195,27 +198,27 @@
 }
 .hero-topline{position:relative}
 .hero-copy em,.intro-copy em,.edit-heading em,.process-heading em{color:#651e39}
-.intro{gap:5%;padding-inline:5.5%}
-.intro-photo{padding:0;margin:0}
 .intro-photo::before,.intro-copy .seam{display:none}
 .intro-photo img,.edit-image {
   border:clamp(5px,1vw,13px) solid #fff4df;
   outline:1px solid #ba985e;
   box-shadow:2px 4px 7px #57371726,5px 13px 24px #5431182b;
 }
-.intro-photo img{height:auto;aspect-ratio:4/4.8}
-.intro-copy p{font-size:1rem;color:#44362e;max-width:52ch}
+.intro-copy p{color:#44362e}
 .intro-copy .eyebrow{display:flex;align-items:center;gap:12px}
 .intro-copy .eyebrow::before{content:"";width:3em;height:4px;border:1px solid #ad8142;border-radius:100% 20%;transform:rotate(-43deg)}
 .cutting-room,.atelier-closing{
-  background:linear-gradient(105deg,#390d21c9,#52182c66),url('/images/textiles/wine.webp') center/cover;
+  background:linear-gradient(105deg,#390d2138,#52182c12),url('/images/textiles/wine.webp') center/cover #45182a;
+}
+.atelier-closing{
+  background-position:center,center 78%;
 }
 .cutting-board{
   background:linear-gradient(120deg,#ddba8f,#f4dfba 53%,#c9a37a);
   box-shadow:-8px 10px #d1af83,-9px 11px #fbe2bd,-9px 16px 18px #180710a6;
 }
 .cloth-pin::before{background:radial-gradient(circle at 30% 25%,#fff3ae,#b58424 47%,#644117);box-shadow:1px 2px 3px #60401699}
-.fit-process{background:linear-gradient(100deg,#f1dcc1ca,#f5e6cfc9),url('/images/textiles/cotton.webp') center/cover}
+.fit-process{background:linear-gradient(100deg,#f1dcc14d,#f5e6cf33),url('/images/textiles/cotton.webp') center/cover #eddbc0}
 .hero-copy .button.dark,.edit-action .atelier-button,.atelier-closing .atelier-button{
   border:1px solid #ad8857;border-radius:6px;background:linear-gradient(#612940,#35101f);
   color:#fff3dc;box-shadow:inset 0 1px #fff5cf45,0 3px 7px #361b1833;
@@ -233,12 +236,11 @@
 @media(max-width:700px){
   .hero::before{top:534px;height:25px;bottom:auto;left:10%;right:8%}
   .hero::after{height:34%;top:2%}
-  .intro-photo{margin-inline:2%}
+  .intro-photo{margin:0;padding:0}
+  .intro-photo img{height:clamp(310px,103vw,400px)}
   .intro-copy h2{font-size:clamp(2.8rem,12vw,3.4rem)}
 }
 @media(min-width:1000px){
-  .hero{height:min(67vw,990px)}
-  .hero-copy{bottom:14%}
   .edit-heading{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:5%}
   .edit-heading h2{font-size:clamp(3rem,4.8vw,5.3rem)}
 }
