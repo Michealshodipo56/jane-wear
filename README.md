@@ -9,6 +9,8 @@
 
 </div>
 
+**Live website:** [jane-wear.vercel.app](https://jane-wear.vercel.app/)
+
 Bespoke Nigerian fashion and tailoring website with a category-based lookbook and outfit inquiries by WhatsApp or email.
 
 ## At a glance
@@ -19,14 +21,32 @@ Bespoke Nigerian fashion and tailoring website with a category-based lookbook an
 | **Outfit details** | Find inspiration and share the selected look with the designer. |
 | **Direct inquiries** | Ask about fabrics and tailoring through WhatsApp or email. |
 
-## Local development
+## Technology and local development
+
+Next.js App Router, React, TypeScript, GSAP/ScrollTrigger, Motion and Tailwind CSS tooling. The site includes a responsive atelier hero, scroll-driven cutting-table details, lookbook filtering and direct contact routes.
 
 ```bash
-npm install
+npm ci
 npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+```bash
 npm run typecheck
 npm run build
+npx next start
 ```
+
+The site is deployed on Vercel. The dedicated 1200 × 630 share artwork is at `public/social-preview.jpg`; Open Graph and Twitter metadata are defined in `app/layout.tsx`.
+
+## Project structure
+
+- `app/` — pages, shared navigation, animation and responsive styles.
+- `app/data.ts` — lookbook and outfit information.
+- `public/` — brand assets, photography and share artwork.
+- [DESIGN.md](DESIGN.md) — creative direction and design notes.
+- [Image sources](assets/images/SOURCES.md) — photography provenance and licensing.
 
 ## Customer journey
 
